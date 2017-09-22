@@ -8,11 +8,10 @@ _Примечание:_ команда вызывается без аргуме�
 
 **Пример**
 ```
-$ chkit login
-
-Enter your email: test@gmail.com
-Password:
-
-Success changed!
-token: QA0u64rOkTtCxxxxxxxxxxliUAnBnPlCbGQfpCQpzqM=
+$ chkit login 
+Enter your email: test@gmail.com 
+Password: 
+********
+Successful login
+Token changed to:  QA0u64rOkTtCxxxxxxxxxxliUAnBnPlCbGQfpCQpzqM=
 ```
