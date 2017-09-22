@@ -19,7 +19,9 @@ Accessing the list of all user Namespaces:
     | default     | 2        | 3Gi         | 300m     | 300Mi       | 1M  | 
     | myns        | 2        | 3Gi         | 140m     | 30Mi        | 1M  | 
     +-------------+----------+-------------+----------+-------------+-----+
+
 selecting myns:
+
    $ chkit config —set-default-namespace myns 
 
    Success changed! 
