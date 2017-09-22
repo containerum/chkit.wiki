@@ -1,7 +1,11 @@
 The `chkit version` command prints information on current client version. 
+
 ### Command syntax
+
 There are no mandatory parameters for `chkit version`:
+
 **Optional parameters:**
+
 | Flag              | Parameter | Description                                                   |
 |-------------------|-----------|---------------------------------------------------------------|
 | `--help` or `-h`  |           | print usage info                                              |
