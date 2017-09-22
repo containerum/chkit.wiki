@@ -12,7 +12,7 @@ You can work with Containerum CLI through Terminal.
 
 6. Check the list of available _Namespaces_:
 
-    $ chkit get ns
+    `$ chkit get ns`
 
 7. Select _Namespace_.
 
