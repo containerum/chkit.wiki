@@ -1,36 +1,40 @@
-Команда `chkit delete` используется для удаления объекта из *Namespace*. Доступные для удаления типы объектов:
+The `chkit delete` command is used to delete an object from _Namespace_. Types of objects that can be deleted:
 
 + *Deployment*
 + *Pod*
 + *Service*
 
-### Синтаксис команды
-Для вызова команды `chkit delete` требуется указать:
+### Command syntax
+To execute `chkit delete`, you need to specify:
 
-| Ключ | Параметр | Описание                              |
+| Flag | Parameter | Description                              |
 |------|----------|---------------------------------------|
-|      | KIND     | тип объекта: *Deployment*, *Pod*, *Service* |
-|      | NAME     | имя объекта                           |
+|      | KIND     | type of object:  *Deployment*, *Pod*, *Service* |
+|      | NAME     | object name                          |
 
-или  
+or
+ 
 
-| Ключ          | Параметр | Описание                                        |
+| Flag | Parameter | Description                                        |
 |---------------|----------|-------------------------------------------------|
-| `--file` или `-f` | FILE     | JSON файл, сгенерированный при создании объекта |
+| `--file` или `-f` | FILE     | JSON file, generated upon object creation 
+ |
 
-Необязательные параметры:
+**Optional parameters**
 
 | Ключ               | Параметр  | Описание                                                   |
 |--------------------|-----------|------------------------------------------------------------|
-| `--namespace` или `-n` | NAMESPACE | имя *Namespace*. _Примечание:_ по умолчанию NAMESPACE = default |
+| `--namespace` or `-n` | NAMESPACE | *Namespace*. name. 
+Note: the default value for NAMESPACE = default |
 | `--pods` | |удаление всех *Pods* в *Deployment*|
-| `--help` или `-h`      |           | вывод справки о команде                                    |
-| `--debug` или `-d`         |           | вывод системной информации о выполнении команды            |
+| `--help` or `-h`      |           | print usage info                                   |
+| `--debug` or `-d`         |           | print system info on command execution           |
 
 ```
-$ chkit [--debug -d ] delete (KIND NAME | --file -f FILE)[--pods][--namespace NAMESPACE][—help | -h]
+$ chkit [--debug -d ] delete (KIND NAME | --file -f FILE) [--namespace NAMESPACE][--help | -h]
+
 ```
-**Пример**
+### Example
 ```
 $ chkit delete deploy myapp
 
