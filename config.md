@@ -6,13 +6,13 @@ To run `chkit config`, you need to specify:
 
 | Flag                                  | Parameter      | Description                                                                                                                |
 |---------------------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------|
-| --set-token or -t                     | TOKEN          | token,value                                                                                                                |
-| --set-default-namespace or -n         | NAMESPACE      | Namespace name. Note: the default value for,NAMESPACE = default                                                            |
-| --set-http-server-address or -H       | HTTPSERVERADDR | HTTP address of API server Note: the default value for,HTTPSERVERADDR = "http://sdk.containerum.io:3333" Value type:string |
-| --set-http-server-timeout             | HTTPSERVERTIME | HTTP server timeout Note: the default value for,HTTPSERVERADDR = 10s Value type:duration                                   |
-| --set-tcp-buffer-size                 | TCPBUFFER      | TCP buffer size Note: the default value for TCPBUFFER = 1024 Value type:int                                                |
-| --set-tcp-server-address string or -T | TCPSERVERADDR  | TCP address of API server Note: the default value for TCPSERVERADDR = "sdk.containerum.io:3000" Value type:string          |
-| --set-tcp-server-timeout duration     | TCPSERVERTIME  | TCP server timeout Note: the default value for TCPSERVERTIME = 10s Value type:duration                                     |
+| `--set-token` or `-t`                     | TOKEN          | token,value                                                                                                                |
+| `--set-default-namespace` or `-n`         | NAMESPACE      | Namespace name. Note: the default value for,NAMESPACE = default                                                            |
+| `--set-http-server-address` or `-H`       | HTTPSERVERADDR | HTTP address of API server Note: the default value for,HTTPSERVERADDR = "http://sdk.containerum.io:3333" Value type:string |
+| `--set-http-server-timeout`             | HTTPSERVERTIME | HTTP server timeout Note: the default value for,HTTPSERVERADDR = 10s Value type:duration                                   |
+| `--set-tcp-buffer-size`                 | TCPBUFFER      | TCP buffer size Note: the default value for TCPBUFFER = 1024 Value type:int                                                |
+| `--set-tcp-server-address` or `-T` | TCPSERVERADDR  | TCP address of API server Note: the default value for TCPSERVERADDR = "sdk.containerum.io:3000" Value type:string          |
+| `--set-tcp-server-timeout`     | TCPSERVERTIME  | TCP server timeout Note: the default value for TCPSERVERTIME = 10s Value type:duration                                     |
 
 ### Optional parameters:
 
