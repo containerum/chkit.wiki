@@ -13,12 +13,12 @@ If you have several _Namespaces_, you can clearly indicate the one you need by s
 Accessing the list of all user Namespaces:
 
     $ chkit get ns 
-+-------------+----------+-------------+----------+-------------+-----+ 
-| NAME        | HARD CPU | HARD MEMORY | USED CPU | USED MEMORY | AGE | 
-+-------------+----------+-------------+----------+-------------+-----+ 
-| default     | 2        | 3Gi         | 300m     | 300Mi       | 1M  | 
-| myns        | 2        | 3Gi         | 140m     | 30Mi        | 1M  | 
-+-------------+----------+-------------+----------+-------------+-----+
+    +-------------+----------+-------------+----------+-------------+-----+ 
+    | NAME        | HARD CPU | HARD MEMORY | USED CPU | USED MEMORY | AGE | 
+    +-------------+----------+-------------+----------+-------------+-----+ 
+    | default     | 2        | 3Gi         | 300m     | 300Mi       | 1M  | 
+    | myns        | 2        | 3Gi         | 140m     | 30Mi        | 1M  | 
+    +-------------+----------+-------------+----------+-------------+-----+
 selecting myns:
    $ chkit config —set-default-namespace myns 
 
