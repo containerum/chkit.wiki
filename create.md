@@ -1,34 +1,32 @@
-## create
-
-Команда `chkit create` создает один из 3-х типов объектов:
+The chkit create command creates one of 3 types of objects:
 
 + *Deployment*
 + *Pod*
 + *Service*
 
-из JSON файла.
+from JSON file.
+You can create JSON file using templates.
 
-Создать JSON файл возможно с помощью [шаблонов](www.google.com).
+### Command syntax
 
-### Синтаксис команды
-Команда `chkit create` вызывается c одним обязательным параметром:
+`chkit create` has to be executed with one mandatory parameter:
 
-| Ключ          | Параметр | Описание       |
+| Flag          | Parameter | Description       |
 |---------------|----------|----------------|
-| `--file` или `-f` | FILE     | имя JSON файла |
+| `--file` или `-f` | FILE     | JSON file name |
 
 
-Необязательные параметры:
+**Optional parameters:**
 
-| Ключ          | Параметр | Описание                                        |
+| Flag          | Parameter | Description                                        |
 |---------------|----------|-------------------------------------------------|
-| `--help` или `-h` |          | вывод справки о команде                         |
-| `--debug` или `-d`    |          | вывод системной информации о выполнении команды |
+| `--help` или `-h` |          | print usage info                         |
+| `--debug` или `-d`    |          | print system info on command execution |
 
 ```
 $ chkit [--debug -d ] create (-f FILE | --file FILE)[--help | -h]
 ```
-**Пример**
+### Example
 ```
 $ chkit create -f MyDeploy.json
 
