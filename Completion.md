@@ -6,7 +6,9 @@ It is possible to enable Terminal completion for `chkit`
 Open `.bashrc`
 
 `$ nano ~/.bashrc `
+
 and make changes as follows:
+
 `source <(chkit genautocomplete)`
 
 **For MacOs:**
