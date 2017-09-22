@@ -22,7 +22,7 @@ Accessing the list of all user Namespaces:
 
 selecting myns:
 
-   $ chkit config —set-default-namespace myns 
+    $ chkit config —set-default-namespace myns 
 
-   Success changed! 
-   namespace: myns
+    Success changed! 
+    namespace: myns
