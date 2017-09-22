@@ -18,7 +18,6 @@ or
 | Flag | Parameter | Description                                        |
 |---------------|----------|-------------------------------------------------|
 | `--file` или `-f` | FILE     | JSON file, generated upon object creation 
- |
 
 **Optional parameters**
 
