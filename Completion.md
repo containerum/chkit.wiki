@@ -25,7 +25,7 @@ Open  `.bash_profile`
 
 and make changes as follows:
 
-`if [ -f $(brew --prefix)/etc/bash_completion ]; then
-. $(brew --prefix)/etc/bash_completion
-fi
-source <(chkit genautocomplete)`
+    if [ -f $(brew --prefix)/etc/bash_completion ]; then
+    . $(brew --prefix)/etc/bash_completion
+    fi
+    source <(chkit genautocomplete)
