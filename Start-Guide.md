@@ -11,8 +11,9 @@ You can work with Containerum CLI through Terminal.
 5. To access your account use the command `chkit login`, enter the username and password that you used to register with containerum.io.
 
 6. Check the list of available _Namespaces_:
-
-    `$ chkit get ns`
+```
+$ chkit get ns
+```
 
 7. Select _Namespace_.
 
