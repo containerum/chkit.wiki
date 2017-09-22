@@ -12,12 +12,15 @@ You can work with Containerum CLI through Terminal.
 
 6. Check the list of available _Namespaces_:
 
-     $ chkit get ns
+    $ chkit get ns
+
 7. Select _Namespace_.
 
 User _Namespace_ is initially set as _default_.
 If you have several _Namespaces_, you can clearly indicate the one you need by selecting it among the available ones. 
-     $ chkit config --set-default-namespace NAMESPACE
+
+    $ chkit config --set-default-namespace NAMESPACE
+
 where NAMESPACE is _Namespace_ name.
 
 8. Now you can launch your first application with our tutorial [Hello, world! it’s Containerum!](https://containerum.com/fast-deploy/hello-world)
