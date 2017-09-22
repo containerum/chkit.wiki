@@ -1,6 +1,6 @@
 The `chkit config` command allows setting a default CLI configuration, used by other commands.
 
-### Синтаксис команды
+### Command syntax
 
 To run `chkit config`, you need to specify:
 
