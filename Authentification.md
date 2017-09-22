@@ -3,5 +3,10 @@ Before you begin working with Containerum CLI, you have to indicate your token (
 `$ chkit config  --set-token TOKEN`
 
 ### Example
-`$ chkit config  --set-token QA0u64rOkTtCxxxxxxxxxxliUAnBnPlCbGQfpCQpzqM=`  `Success changed! token: QA0u64rOkTtCxxxxxxxxxxliUAnBnPlCbGQfpCQpzqM= `
+`$ chkit config  --set-token QA0u64rOkTtCxxxxxxxxxxliUAnBnPlCbGQfpCQpzqM=` 
+
+
+
+
+ `Success changed! token: QA0u64rOkTtCxxxxxxxxxxliUAnBnPlCbGQfpCQpzqM= `
 
