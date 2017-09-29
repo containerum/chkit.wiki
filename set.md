@@ -23,7 +23,7 @@ To execute `chkit set`, you need to specify:
 ```
 $  chkit set KIND DEPLOY [CONTAINER] PARAMETER=VALUE [flags]
 ```
-**Example**
+### Example
 ```
 Set nginx image for an already running myapp application: 
 $ chkit set deploy myapp image=nginx 
