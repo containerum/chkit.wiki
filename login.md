@@ -1,4 +1,4 @@
-The `chkit login` command starts a session and sets the token value in config.
+The `chkit login` command starts a session and sets the token value in `config`.
 
 
 ### Command syntax
