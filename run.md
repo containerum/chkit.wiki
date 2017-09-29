@@ -61,7 +61,7 @@ RAM resources are measured in bytes. You can use both integral and fractional va
 *E.g.*, RAM = 1,28e+8byte = 128Mi = 128Mb = 0,128Gi = 0,128Gb.
 
 
-**Example**
+### Example
 ```
 $ chkit run myapp --configure 
  
