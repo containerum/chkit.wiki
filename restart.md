@@ -1,23 +1,24 @@
-Команда `chkit restart` используется для перезапуска всех *Pods* по имени *Deployment*.
+The `chkit restart` command is used to restart all *Pods* named *Deployment*.
 
-### Синтаксис команды
 
-Для вызова команды `chkit restart` требуется указать:
+### Command syntax
 
-| Ключ | Параметр | Описание                              |
+To execute `chkit restart`, you need to specify:
+
+| Flag | Parameter | Description                              |
 |------|----------|---------------------------------------|
-|      | NAME     | имя объекта *Deployment*              |
+|      | NAME     | *Deployment* name             |
 
-Необязательные параметры:
+**Optional parameters:**
 
-| Ключ               | Параметр  | Описание                                                   |
+| Flag               | Parameter | Description                                                   |
 |--------------------|-----------|------------------------------------------------------------|
-| `--help` или `-h`  |           | вывод справки о команде                                    |
-| `--debug` или `-d` |           | вывод системной информации о выполнении команды            |
+| `--help` or `-h`  |           | print usage info                                   |
+| `--debug` or `-d` |           | print system info on command execution           |
 ```
 chkit [--debug -d ] restart NAME [--namespace NAMESPACE][-h | --help]
 ```
-**Пример**
+**Example**
 ```
 $ chkit restart myapp
 
