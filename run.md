@@ -5,10 +5,9 @@ To execute `chkit run` command, you need to specify:
 
 | Flag                  | Parameter | Description                                                               |
 |----------------------|----------|------------------------------------------------------------------------|
-|                | NAME     | Object name. 
-_Note_: object name can only contain lower-case letters |
+|                | NAME     | Object name. _Note_: object name can only contain lower-case letters |
 | `--image` или `-i` | IMAGE    | image name                                                             |
-| `--configure`    |          | option to use step-by-step input of parameters in dialogue mode                                |
+| `--configure`    |          | option to use step-by-step input of parameters in dialogue mode      |                       
 
 **Optional parameters:**
 
@@ -16,16 +15,17 @@ _Note_: object name can only contain lower-case letters |
 |---------------------|----------------|------------------------------------------------------------------|
 | `--help` or `-h`       |                | print usage info                                          |
 | `--env` or `-e`        | ENV            | environment variables for a container in the *Pod*                        |
+| `--volume` or `-v`         |                |монтирование *Volume*|
 | `--ports` or `-p`      | PORTS          | ports to be opened                                     |
 | `--replicas` or `-r`   | REPLICAS_COUNT | number of replicas for *Pod*
 _Note_: the default value for REPLICAS_COUNT = 1                                       |
-| `--memory or -m`     | MEMORY         | количество памяти RAM на *Pod*                                     |
-| `--cpu` or `-c`        | CPU            | выделенная часть ресурсов CPU доступная *Pod*                      |
-| `--commands` or `-cmd` | COMMANDS       | команды, которые будут выполнены при запуске контейнера в *Pod*    |
-| `--labels` or `-ls`    | LABELS         | теги для *Deployment*. У всех *Pod* в *Deployment* одни и те же теги   |
-| `--namespace` or `-n`  | NAMESPACE      | название *Namespace*. _Примечание:_ по умолчанию NAMESPACE = default |
-| `--debug` or `-d`          |                | вывод системной информации о выполнении команды                  |
-| `--volume` or `-v`         |                |монтирование *Volume*|
+| `--memory or -m`     | MEMORY         | amount of RAM per *Pod*   _Note_: the default value for MEMORY = 128Mi |
+| `--cpu` or `-c`        | CPU            | allocated part of CPU resources available to *Pod*. Note: the default value for CPU = 100m *Pod* |
+| `--commands` or `-cmd` | COMMANDS       | commands to be executed upon launching a container in *Pod*    |
+| `--labels` or `-ls`    | LABELS         | tags for *Deployment*. All *Pods* in *Deployment* have the same tags   |
+| `--namespace` or `-n`  | NAMESPACE      | *Namespace* name. *Note*: the default value for NAMESPACE = default |
+| `--debug` or `-d`          |                | print system info on command execution                   |
+
 
 ```
 $ chkit [--debug -d ] run NAME
@@ -43,23 +43,25 @@ $ chkit [--debug -d ] run NAME
 [--help | -h]
 ```
 
-Альтернативный вариант вызова команды `chkit run`, используя флаг `--configure`:
+An alternative way to execute `chkit run`, using `--configure flag`:
 
 ```
 $ chkit run NAME --configure
 ```
 
-Далее необходимо ввести единственный обязательный параметр - имя образа приложения. Все остальные необязательные параметры, описанные выше, будут предложены для ввода в диалоговом режиме, но их можно будет пропустить.
+Then it is necessary to enter the only mandatory parameter – application image name. All other optional parameters, described above, will be requested to input in the dialogue mode, but may be skipped.
 
-### Единицы измерения CPU и RAM
+### CPU and RAM units
 
-Ресурсы CPU измеряются в cpus. Доступны для использования как целые, так и дробные значения. Используйте суффикс m (mili, мили).
-Например, CPU = 100m = 100mcpu = 0.1cpu.
+CPU units are measured in cpus units. You can use both integral and fractional values. Use the suffix m (milli).
+*E.g.*, CPU = 100m = 100mcpu = 0.1cpu.
 
-Ресурсы RAM измеряются в байтах. Доступны для использования как целые, так и дробные значения. Используйте суффиксы Mi(Mega, мега) и Gi(Giga, гига).
-Например, RAM = 1,28e+8байт = 128Mi = 128Mb = 0,128Gi = 0,128Gb.
 
-**Пример**
+RAM resources are measured in bytes. You can use both integral and fractional values. Use the suffixes Mi(Mega) and Gi(Giga).
+*E.g.*, RAM = 1,28e+8byte = 128Mi = 128Mb = 0,128Gi = 0,128Gb.
+
+
+**Example**
 ```
 $ chkit run myapp --configure 
  
