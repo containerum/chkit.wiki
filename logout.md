@@ -1,12 +1,12 @@
-Команда `chkit logout` завершает сессию и сбрасывает токен в `config`.
+The `chkit logout` command ends the session and resets the token in `config`. 
 
-### Синтаксис команды
+### Command syntax
 ```
 $ chkit logout
 ```
-_Примечание:_ команда вызывается без аргументов.
+_Note_:  the command is executed without arguments.
 
-**Пример**
+**Example**
 ```
 $ chkit logout
 
