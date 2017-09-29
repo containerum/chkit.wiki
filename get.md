@@ -1,4 +1,4 @@
-Команда `chkit get` выводит список всех имеющихся у пользователя объектов одного из 3-х типов:
+The `chkit get` command prints the list of all user objects of one of 3 types:
 
 + *Deployment*
 + *Pod*
@@ -7,28 +7,30 @@
 
 При указании имени объекта `chkit get` выводит информацию по нему.
 
-### Синтаксис команды
-Для вызова команды chkit get требуется указать:
+### Command syntax
 
-| Ключ | Параметр | Описание                              |
+To execute `chkit get`, you need to specify:
+
+| Flag | Parameter | Description                              |
 |------|----------|---------------------------------------|
-|      | KIND     | тип объекта: *Deployment*,  *Pod*, *Service* |
+|      | KIND     | object type:  *Deployment*,  *Pod*, *Service* |
 
-или
+or
 
-| Ключ          | Параметр | Описание                                        |
+| Flag          | Parameter | Description                                        |
 |---------------|----------|-------------------------------------------------|
-| `--file` или `-f` | FILE     | JSON файл, сгенерированный при создании объекта |
+| `--file` or `-f` | FILE     | JSON file, generated upon object creation |
 
-Необязательные параметры:
+**Optional parameters:**
 
-| Ключ               | Параметр  | Описание                                                                    |
+| Flag               | Parameter  | Description                                                                    |
 |--------------------|-----------|-----------------------------------------------------------------------------|
-|                    | NAME      | имя существующего объекта                                                   |
-| `--output` или `-o`    | OUTPUT    | формат вывода: json, yaml, pretty. _Примечание:_ по умолчанию OUTPUT = pretty |
-| `--namespace` или `-n` | NAMESPACE | имя *Namespace*. _Примечание:_ по умолчанию NAMESPACE = default                 |
-| `--help` или `-h`      |           | вывод справки о команде                                                     |
-| `--debug` или `-d`        |           | вывод системной информации о выполнении команды                             |
+|                    | NAME      | name of an existing object                                                  |
+| `--output` or `-o`    | OUTPUT    | output format: json, yaml, pretty. Note: the default value for  OUTPUT = pretty |
+| `--namespace` or `-n` | NAMESPACE | *Namespace* name _Note_: the default value for NAMESPACE = default                 |
+| `--help` or `-h`      |           | print usage info                                                     |
+| `--debug` or `-d`        |           | print system info on command execution                            |
+| `--sort-by ` or `-s`        |           | sort list _Note_: by default, the list is sorted by "NAME"                            |
 
 ```
 $ chkit [--debug -d ] get (KIND [NAME] | --file —f FILE) [-o OUTPUT] [--namespace NAMESPACE][--help | -h]
