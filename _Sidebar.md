@@ -7,8 +7,19 @@
 + [Object Types](https://github.com/containerum/chkit/wiki/Object-types)
 + [Containerum CLI commands](https://github.com/containerum/chkit/wiki/Containerum-CLI-commands)
   + [config](https://github.com/containerum/chkit/wiki/config)
-  + [config](https://github.com/containerum/chkit/wiki/config)
-  + [config](https://github.com/containerum/chkit/wiki/config)
-  + [config](https://github.com/containerum/chkit/wiki/config)
-  + [config](https://github.com/containerum/chkit/wiki/config)
-  + [config](https://github.com/containerum/chkit/wiki/config)
+  + [create](https://github.com/containerum/chkit/wiki/create)
+  + [delete](https://github.com/containerum/chkit/wiki/delete)
+  + [expose](https://github.com/containerum/chkit/wiki/expose)
+  + [get](https://github.com/containerum/chkit/wiki/get)
+  + [help](https://github.com/containerum/chkit/wiki/help)
+  + [login](https://github.com/containerum/chkit/wiki/login)
+  + [logout](https://github.com/containerum/chkit/wiki/logout)
+  + [restart](https://github.com/containerum/chkit/wiki/restart)
+  + [run](https://github.com/containerum/chkit/wiki/run)
+  + [set](https://github.com/containerum/chkit/wiki/set)
+  + [version](https://github.com/containerum/chkit/wiki/version)
+  + [volume](https://github.com/containerum/chkit/wiki/volume)
+
+
+
+
