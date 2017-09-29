@@ -1,6 +1,6 @@
 1.[Home](https://github.com/containerum/chkit/wiki)
 + [Start Guide](https://github.com/containerum/chkit/wiki/Start-Guide)
-+ [Installation](https://github.com/containerum/chkit/wiki)
++ [Installation](https://github.com/containerum/chkit/wiki/Installing-Containerum-CLI-from-binaries)
   + [Completion](https://github.com/containerum/chkit/wiki/Completion)
   + [Configuring Containerum CLI](https://github.com/containerum/chkit/wiki/Configuring-Containerum-CLI)
   + [Authentification](https://github.com/containerum/chkit/wiki/Authentification)
@@ -19,7 +19,6 @@
   + [set](https://github.com/containerum/chkit/wiki/set)
   + [version](https://github.com/containerum/chkit/wiki/version)
   + [volume](https://github.com/containerum/chkit/wiki/volume)
-
 
 
 
