@@ -7,7 +7,7 @@ $ chkit login
 ```
 _Note_: the command is executed without arguments. Once executed, the command requests email and password accordingly.
 
-**Example**
+### Example
 ```
 $ chkit login 
 Enter your email: test@gmail.com 
