@@ -1,30 +1,31 @@
-Команда `chkit run` создает *Deployment* и автоматически JSON файл, который содержит параметры *Deployment*. Файл run.json сохраняется в директорию $HOME/.containerum/src/json_templates.
+The `chkit run` command creates a _Deployment_ and automatically generates a JSON file which contains _Deployment_ parameters. The `run.json` file is saved in the directory `$HOME/.containerum/src/json_templates`.
 
-### Синтаксис команды
-Для вызова команды `chkit run`  требуется указать:
+### Command syntax
+To execute `chkit run` command, you need to specify:
 
-| Ключ                  | Параметр | Описание                                                               |
+| Flag                  | Parameter | Description                                                               |
 |----------------------|----------|------------------------------------------------------------------------|
-|                | NAME     | имя объекта. _Примечание:_ имя объекта не должно содержать заглавных букв |
-| `--image` или `-i` | IMAGE    | имя образа                                                             |
-| `--configure`    |          | возможность поэтапного ввода парметров в диалоговом режиме                                |
+|                | NAME     | Object name. 
+_Note_: object name can only contain lower-case letters |
+| `--image` или `-i` | IMAGE    | image name                                                             |
+| `--configure`    |          | option to use step-by-step input of parameters in dialogue mode                                |
 
+**Optional parameters:**
 
-Необязательные параметры:
-
-| Ключ                | Параметр       | Описание                                                         |
+| Flag                | Parameter       | Description                                                         |
 |---------------------|----------------|------------------------------------------------------------------|
-| `--help` или `-h`       |                | вывод справки о команде                                          |
-| `--env` или `-e`        | ENV            | переменные окружения для контейнера в *Pod*                        |
-| `--ports` или `-p`      | PORTS          | порты, которые будут открыты                                     |
-| `--replicas` или `-r`   | REPLICAS_COUNT | количество реплик для *Pod*                                        |
-| `--memory или -m`     | MEMORY         | количество памяти RAM на *Pod*                                     |
-| `--cpu` или `-c`        | CPU            | выделенная часть ресурсов CPU доступная *Pod*                      |
-| `--commands` или `-cmd` | COMMANDS       | команды, которые будут выполнены при запуске контейнера в *Pod*    |
-| `--labels` или `-ls`    | LABELS         | теги для *Deployment*. У всех *Pod* в *Deployment* одни и те же теги   |
-| `--namespace` или `-n`  | NAMESPACE      | название *Namespace*. _Примечание:_ по умолчанию NAMESPACE = default |
-| `--debug` или `-d`          |                | вывод системной информации о выполнении команды                  |
-| `--volume` или `-v`         |                |монтирование *Volume*|
+| `--help` or `-h`       |                | print usage info                                          |
+| `--env` or `-e`        | ENV            | environment variables for a container in the *Pod*                        |
+| `--ports` or `-p`      | PORTS          | ports to be opened                                     |
+| `--replicas` or `-r`   | REPLICAS_COUNT | number of replicas for *Pod*
+_Note_: the default value for REPLICAS_COUNT = 1                                       |
+| `--memory or -m`     | MEMORY         | количество памяти RAM на *Pod*                                     |
+| `--cpu` or `-c`        | CPU            | выделенная часть ресурсов CPU доступная *Pod*                      |
+| `--commands` or `-cmd` | COMMANDS       | команды, которые будут выполнены при запуске контейнера в *Pod*    |
+| `--labels` or `-ls`    | LABELS         | теги для *Deployment*. У всех *Pod* в *Deployment* одни и те же теги   |
+| `--namespace` or `-n`  | NAMESPACE      | название *Namespace*. _Примечание:_ по умолчанию NAMESPACE = default |
+| `--debug` or `-d`          |                | вывод системной информации о выполнении команды                  |
+| `--volume` or `-v`         |                |монтирование *Volume*|
 
 ```
 $ chkit [--debug -d ] run NAME
