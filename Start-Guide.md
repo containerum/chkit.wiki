@@ -6,7 +6,7 @@ You can work with Containerum CLI through Terminal.
 
 3. Launch Terminal on your computer.
 
-4. Follow the installation instructions
+4. Follow the [installation instructions](https://github.com/containerum/chkit/wiki/Installing-Containerum-CLI-from-binaries)
 
 5. To access your account use the command `chkit login`, enter the username and password that you used to register with containerum.io.
 
