@@ -1,13 +1,13 @@
-Команда `chkit --help` или `chkit -h` показывает список всех команд и их краткое описание.
+The `chkit help` command displays the list of all commands and their short descriptions. 
 
-
-### Синтаксис команды
+### Command syntax
 ```
-$ chkit —h
+$ chkit help
 ```
-_Примечание:_ команда вызывается без аргументов.
+_Note_: the command is executed without arguments.
 
-**Пример**
+**Example**
+
 ```
 $ chkit get -h 
 Usage:
