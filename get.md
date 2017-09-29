@@ -3,9 +3,9 @@ The `chkit get` command prints the list of all user objects of one of 3 types:
 + *Deployment*
 + *Pod*
 + *Service*
-и информацию о *Namespace*.
+and *Namespace* information.
 
-При указании имени объекта `chkit get` выводит информацию по нему.
+To get information about an object with `chkit get`, it is necessary to specify its name.
 
 ### Command syntax
 
