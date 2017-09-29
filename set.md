@@ -1,32 +1,31 @@
-Команда `chkit set` меняет один из параметров в *Deployment*.
+The `chkit set` command changes one of parameters in *Deployment*.
 
-_Примечание:_ на данным момент доступно изменение параметра image (образ приложения).
+### Command syntax
 
-### Синтаксис команды
-Для вызова команды `chkit set` требуется указать:
+To execute `chkit set`, you need to specify:
 
-| Ключ | Параметр        | Описание                                                                        |
+| Flag | Parameter        | Description                                                                        |
 |------|-----------------|---------------------------------------------------------------------------------|
-|      | KIND            | тип объекта:*Deployment*                                                        |
-|      | DEPLOY          | имя Deployment                                                                  |
-|      | PARAMETER       | изменяемый параметр в Deployment. _Примечание:_ доступные параметры для изменения:image (образ приложения);replicas (количество реплик приложения);                                                                    
+|      | KIND            | object type: *Deployment*                                                        |
+|      | DEPLOY          | *Deployment*  name                                                                  |
+|      | PARAMETER       | Parameter to be changed in *Deployment*. *Note*:  parameters available for changing:  image(application image);  replicas (number of application replicas);     |                                                              
 |      | VALUE           | значение для PARAMETER                                                          |
 
+**Optional parameters:**
 
-
-Необязательные параметры:
-
-| Ключ               | Параметр  | Описание                                                    |
+| Flag               | Parameter  | Description                                                    |
 |--------------------|-----------|-------------------------------------------------------------|
-| `--help` или `-h`      |           | вывод справки о команде                                     |
-| `--namespace` или `-n` | NAMESPACE | имя *Namespace*. _Примечание:_ по умолчанию NAMESPACE = default |
-| `--debug` или `-d`     |           | вывод системной информации о выполнении команды             |
+| `--help` or `-h`      |           | print usage info                                     |
+| `--namespace` or `-n` | NAMESPACE | *Namespace* name. *Note*: the default value for NAMESPACE = default |
+|  | CONTAINER | container name |
+| `--debug` or `-d`     |           | print system info on command execution    |
 
 ```
-$ $ chkit set KIND DEPLOY [CONTAINER] PARAMETER=VALUE [flags]
+$  chkit set KIND DEPLOY [CONTAINER] PARAMETER=VALUE [flags]
 ```
-**Пример**
+**Example**
 ```
+Set nginx image for an already running myapp application: 
 $ chkit set deploy myapp image=nginx 
  
 http://146.185.135.181:3333/namespaces/default/container/myapp 
