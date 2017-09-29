@@ -35,7 +35,7 @@ or
 ```
 $ chkit [--debug -d ] get (KIND [NAME] | --file —f FILE) [-o OUTPUT] [--namespace NAMESPACE][--help | -h]
 ```
-**Пример**
+**Example**
 ```
 $ chkit get deploy
 
