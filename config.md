@@ -25,7 +25,7 @@ To run `chkit config`, you need to specify:
 $ chkit config [--debug -d ] (--set-token -t TOKEN  | --set-default-namespace -n NAMESPACE | --set-http-server-address -H HTTPSERVERADDR | --set-http-server-timeout HTTPSERVERTIME | --set-tcp-buffer-size TCPBUFFER | --set-tcp-server-address -T TCPSERVERADDR | --set-tcp-server-timeout TCPSERVERTIME )[--help | -h]
 
 ```
-**Пример**
+### Example
 ```
 $ chkit config 
  
