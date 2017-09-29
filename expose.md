@@ -1,24 +1,33 @@
-Команда `chkit expose` создает *Service*, в котором устанавливается протокол и список выходных портов. 
-Также создает автоматически JSON файл, который содержит параметры *Service*. 
-Файл expose.json сохраняется в директорию `$HOME/.containerum/src/json_templates`.
+The `chkit expose` command creates a Service, which sets a protocol and list of all exposed ports. It also automatically creates a JSON file, which contains parameters for Service. The created file expose.json is kept in the directory `$HOME/.containerum/src/json_templates`.
 
 
-### Синтаксис команды
-Для вызова команды `chkit expose`  требуется указать:
 
-| Ключ           | Параметр | Описание                                                                                                                                                                                                                                                                                                                                                                |
+### Command syntax
+
+To execute chkit expose, you need to specify:
+
+| Flag           | Parameter | Description                                                                                                                                                                                                                                                                                                                                                                |
 |----------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                | KIND     | тип объекта: *Deployment*                                                                                                                                                                                                                                                                                                                                                 |
-|                | NAME     | имя объекта. _Примечание:_ имя объекта не должно содержать заглавных букв                                                                                                                                                                                                                                                                                                   |
-| `--ports` или `-p` | PORTS    | Формат ввода:  Для создания внешнего сервиса  PORTNAME:TARGETPORT[:PROTOCOL]  Для создания внутреннего сервиса  PORTNAME:TARGETPORT:PORT[:PROTOCOL]  PORTNAME - имя порта, используемого в сервисе TARGETPORT - номер порта, используемого в *Pod* PORT - номер внутреннего порта PROTOCOL - протокол передачи данных TCP или UDP _Примечание:_: По умолчанию PROTOCOL = TCP |
+|                | KIND     | type of object: *Deployment*                                                                                                                                                                                                                                                                                                                                                 |
+|                | NAME     | object name. _Note_: object name can only contain lower-case letters.                                                                                                                                                                                                                                                                                                   |
+| `--ports` or `-p` | PORTS    | Input format: 
+To create an external service PORTNAME:TARGETPORT[:PROTOCOL] 
+To create an internal service PORTNAME:TARGETPORT:PORT[:PROTOCOL] 
+PORTNAME – port name inside the service
+TARGETPORT – port number inside the *Pod* 
+PORT – internal port number 
+PROTOCOL - TCP or UDP protocol
+
+Note: The default value for PROTOCOL = TCP |
 
 Необязательные параметры:
 
-| Ключ               | Параметр  | Описание                                                         |
+| Flag               | Parameter  | Description                                                         |
 |--------------------|-----------|------------------------------------------------------------------|
-| `--help` или   `-h`      |           | вывод справки о команде                                          |
-| `--namespace` или `-n` | NAMESPACE | название *Namespace*. _Примечание:_ по умолчанию NAMESPACE = default<br/> |
-| `--debug` или `-d`         |           | вывод системной информации о выполнении команды                  |
+| `--help` or   `-h`      |           | print usage info                                         |
+| `--namespace` or `-n` | NAMESPACE | *Namespace*. 
+*Note*: the default value for NAMESPACE = default |
+| `--debug` or `-d`         |           | print system info on command execution                |
 
 
 ```
