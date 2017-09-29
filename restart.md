@@ -18,7 +18,7 @@ To execute `chkit restart`, you need to specify:
 ```
 chkit [--debug -d ] restart NAME [--namespace NAMESPACE][-h | --help]
 ```
-**Example**
+### Example
 ```
 $ chkit restart myapp
 
