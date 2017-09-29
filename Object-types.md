@@ -1,6 +1,6 @@
 Containerum CLI offers access to four types of objects: **_Namespace_**, **_Deployment_**, **_Pod_**, **_Service_**.
 
-Containerum CLI allows managing three types of objects, switching between _Namespaces_.
+Containerum CLI allows managing three types of objects, switching between **_Namespaces_**.
 
 **_Namespace_** is an isolated environment that unites all objects of a user or a user group into a single space, utilizing allocated memory span and CPU resources.
 
