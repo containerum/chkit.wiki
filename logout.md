@@ -6,7 +6,7 @@ $ chkit logout
 ```
 _Note_:  the command is executed without arguments.
 
-**Example**
+### Example
 ```
 $ chkit logout
 
