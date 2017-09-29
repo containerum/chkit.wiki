@@ -8,6 +8,8 @@ _Note_: the command is executed without arguments.
 
 **Example**
 ```
+$ chkit help
+
 Usage:
   chkit [flags]
   chkit [command]
