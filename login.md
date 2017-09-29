@@ -1,12 +1,13 @@
-Команда `chkit login` открывает сессию и устанавливает токен в `config`.
+The `chkit login` command starts a session and sets the token value in config.
 
-### Синтаксис команды
+
+### Command syntax
 ```
 $ chkit login
 ```
-_Примечание:_ команда вызывается без аргументов. При вызове команды в диалоговом режиме вводятся e-mail и пароль.
+_Note_: the command is executed without arguments. Once executed, the command requests email and password accordingly.
 
-**Пример**
+**Example***
 ```
 $ chkit login 
 Enter your email: test@gmail.com 
