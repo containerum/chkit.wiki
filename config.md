@@ -14,7 +14,7 @@ To run `chkit config`, you need to specify:
 | `--set-tcp-server-address` or `-T` | TCPSERVERADDR  | TCP address of API server Note: the default value for TCPSERVERADDR = "sdk.containerum.io:3000" Value type:string          |
 | `--set-tcp-server-timeout`     | TCPSERVERTIME  | TCP server timeout Note: the default value for TCPSERVERTIME = 10s Value type:duration                                     |
 
-### Optional parameters:
+**Optional parameters:**
 
 | Flag          | Parameter | Description                                        |
 |---------------|----------|-------------------------------------------------|
