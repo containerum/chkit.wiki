@@ -33,7 +33,7 @@ update environment variables for **MacOs**:
 ```
 $ source .bash_profile
 ```
-or for Ubuntu:
+or for **Ubuntu**:
 ```
 $ source .bashrc
 ```
