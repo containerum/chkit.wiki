@@ -18,8 +18,8 @@ To run `chkit config`, you need to specify:
 
 | Flag          | Parameter | Description                                        |
 |---------------|----------|-------------------------------------------------|
-| `--help` или `-h` |          | print usage info                        |
-| `--debug` или `-d `   |          | print system info on command execution |
+| `--help` or `-h` |          | print usage info                        |
+| `--debug` or `-d `   |          | print system info on command execution |
 
 ```
 $ chkit config [--debug -d ] (--set-token -t TOKEN  | --set-default-namespace -n NAMESPACE | --set-http-server-address -H HTTPSERVERADDR | --set-http-server-timeout HTTPSERVERTIME | --set-tcp-buffer-size TCPBUFFER | --set-tcp-server-address -T TCPSERVERADDR | --set-tcp-server-timeout TCPSERVERTIME )[--help | -h]
