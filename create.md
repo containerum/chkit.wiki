@@ -102,7 +102,7 @@ To create for example nginx *Deployment* you can use this template:
     }
 }	
 ```
-To create *Servise* for nginx you can use this template:
+To create *Service* for nginx you can use this template:
 
 ```
 {
