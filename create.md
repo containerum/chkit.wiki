@@ -20,8 +20,8 @@ You can create JSON file using templates.
 
 | Flag          | Parameter | Description                                        |
 |---------------|----------|-------------------------------------------------|
-| `--help` или `-h` |          | print usage info                         |
-| `--debug` или `-d`    |          | print system info on command execution |
+| `--help` or `-h` |          | print usage info                         |
+| `--debug` or `-d`    |          | print system info on command execution |
 
 ```
 $ chkit [--debug -d ] create (-f FILE | --file FILE)[--help | -h]
