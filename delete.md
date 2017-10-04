@@ -23,9 +23,7 @@ or
 
 | Flag               | Parameter  | Description                                                   |
 |--------------------|-----------|------------------------------------------------------------|
-| `--namespace` or `-n` | NAMESPACE | *Namespace*. name. 
-Note: the default value for NAMESPACE = default |
-| `--pods` | |удаление всех *Pods* в *Deployment*|
+| `--namespace` or `-n` | NAMESPACE | *Namespace*. name. Note: the default value for NAMESPACE = default |
 | `--help` or `-h`      |           | print usage info                                   |
 | `--debug` or `-d`         |           | print system info on command execution           |
 
