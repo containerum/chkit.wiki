@@ -17,8 +17,7 @@ To execute chkit expose, you need to specify:
 | Flag               | Parameter  | Description                                                         |
 |--------------------|-----------|------------------------------------------------------------------|
 | `--help` or   `-h`      |           | print usage info                                         |
-| `--namespace` or `-n` | NAMESPACE | *Namespace*. 
-*Note*: the default value for NAMESPACE = default |
+| `--namespace` or `-n` | NAMESPACE | *Namespace*.  <br/>*Note*: the default value for NAMESPACE = default |
 | `--debug` or `-d`         |           | print system info on command execution                |
 
 
