@@ -15,7 +15,7 @@ To execute `chkit run` command, you need to specify:
 |---------------------|----------------|------------------------------------------------------------------|
 | `--help` or `-h`       |                | print usage info                                          |
 | `--env` or `-e`        | ENV            | environment variables for a container in the *Pod*                        |
-| `--volume` or `-v`         |                |монтирование *Volume*|
+| `--volume` or `-v`         |                |add *Volume*|
 | `--ports` or `-p`      | PORTS          | ports to be opened                                     |
 | `--replicas` or `-r`   | REPLICAS_COUNT | number of replicas for *Pod*
 _Note_: the default value for REPLICAS_COUNT = 1                                       |
