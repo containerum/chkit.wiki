@@ -17,11 +17,11 @@ or
 
 | Flag | Parameter | Description                                        |
 |---------------|----------|-------------------------------------------------|
-| `--file` или `-f` | FILE     | JSON file, generated upon object creation 
+| `--file` or `-f` | FILE     | JSON file, generated upon object creation 
 
 **Optional parameters**
 
-| Ключ               | Параметр  | Описание                                                   |
+| Flag               | Parameter  | Description                                                   |
 |--------------------|-----------|------------------------------------------------------------|
 | `--namespace` or `-n` | NAMESPACE | *Namespace*. name. 
 Note: the default value for NAMESPACE = default |
