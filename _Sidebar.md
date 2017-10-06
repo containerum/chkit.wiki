@@ -1,9 +1,9 @@
   ## [Home](https://github.com/containerum/chkit/wiki)
 + ### [Start Guide](https://github.com/containerum/chkit/wiki/Start-Guide)
 + ### [Installation](https://github.com/containerum/chkit/wiki/Installing-Containerum-CLI-from-binaries)
-  + [Completion](https://github.com/containerum/chkit/wiki/Completion)
-  + [Configuring Containerum CLI](https://github.com/containerum/chkit/wiki/Configuring-Containerum-CLI)
   + [Authentification](https://github.com/containerum/chkit/wiki/Authentification)
+  + [Configuring Containerum CLI](https://github.com/containerum/chkit/wiki/Configuring-Containerum-CLI)
+  + [Completion](https://github.com/containerum/chkit/wiki/Completion)
 + ### [Object Types](https://github.com/containerum/chkit/wiki/Object-types)
 + ### [Containerum CLI commands](https://github.com/containerum/chkit/wiki/Containerum-CLI-commands)
   + [config](https://github.com/containerum/chkit/wiki/config)
@@ -19,6 +19,5 @@
   + [set](https://github.com/containerum/chkit/wiki/set)
   + [version](https://github.com/containerum/chkit/wiki/version)
   + [volume](https://github.com/containerum/chkit/wiki/volume)
-
 
 
