@@ -1,9 +1,13 @@
-Before you begin working with Containerum CLI, you have to indicate your token (TOKEN). You can find the token on [web.containerum.com](web.containerum.com) in user profile section.
+Before you begin working with Containerum CLI, you have to login. You should use `chkit login` command.
 
-    $ chkit config  --set-token TOKEN
+
 
 ### Example
-    $ chkit config  --set-token QA0u64rOkTtCxxxxxxxxxxliUAnBnPlCbGQfpCQpzqM=
-
-    Success changed! token: QA0u64rOkTtCxxxxxxxxxxliUAnBnPlCbGQfpCQpzqM=
-
+```
+$ chkit login 
+Enter your email: test@gmail.com 
+Password: 
+********
+Successful login
+Token changed to:  QA0u64rOkTtCxxxxxxxxxxliUAnBnPlCbGQfpCQpzqM=
+```
