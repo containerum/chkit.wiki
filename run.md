@@ -7,6 +7,9 @@ To execute `chkit run` command, you need to specify:
 |----------------------|----------|------------------------------------------------------------------------|
 |                | NAME     | Object name. _Note_: object name can only contain lower-case letters |
 | `--image` или `-i` | IMAGE    | image name                                                             |
+or
+| Flag                  | Parameter | Description                                                               |
+|----------------------|----------|------------------------------------------------------------------------|
 | `--configure`    |          | option to use step-by-step input of parameters in dialogue mode      |                       
 
 **Optional parameters:**
