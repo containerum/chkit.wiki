@@ -6,7 +6,7 @@ In this section you will find the list of Containerum CLI commands and examples 
 | `create`  | creating an object in Namespace: Deployment, Pod or Service from a JSON file      |
 | `delete`  | deleting an object from Namespace: Deployment, Pod or Service                     |
 | `expose`  | creating a Service                                                                |
-| `get`     | listing,all objects in Namespace: Deployment, Pod, Service                        |
+| `get`     | listing all objects in Namespace: Deployment, Pod, Service                        |
 | `help`    | command description                                                               |
 | `login`   | login                                                                             |
 | `logout`  | log out                                                                           |
@@ -14,4 +14,4 @@ In this section you will find the list of Containerum CLI commands and examples 
 | `run`     | running a Deployment                                                              |
 | `set`     | configuring Deployment settings                                                   |
 | `version` | client version info                                                               |
-| `volume`  | listing all external volumes                                                      |
+| `volume`  | listing all external volumes or info about an particular volume                   |
