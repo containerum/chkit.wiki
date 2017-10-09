@@ -133,3 +133,63 @@ To create *Service* for nginx you can use this template:
     }
 }
 ```
+
+### JSON Specification 
+
+For *Deployment*:
+```
+.kind  - kind of object ("Deployment")
+.metadata - metainfo
+  .labels - labels
+  .name - name of object
+.spec - specification
+  .replicas - quantity of replicas
+  .template - template for pods
+    .metadata - metainfo for pods
+      .labels - labels for pods
+      .name - name of pod
+    .spec - specification for pods
+      .containers - containers list
+      [
+        .command - commands for deployment
+        .env - environment variables
+          .name - name of environment variable
+          .value - value of environment variable
+        .image - image of deployment for container
+        .name - name of container
+        .ports - ports
+        [
+          .containers - container's port
+        ]
+        .resources - resources for the container
+          .requests - resources for the pod
+            .cpu - CPU
+            .memory - RAM
+        .volumeMounts - external volumes for the container
+        [
+          .name - name of volume
+          .mountPath - path for the volume in the container
+          .subPath - path in the volume
+        ]
+      ]
+      .volume - list of volume
+      [
+        .name - name of volume
+      ]
+```
+For *Service*:
+```
+.kind  - kind of object ("Service")
+.metadata - metainfo
+  .labels - labels
+  .name - name
+.spec - specification
+    .ports - ports
+    [
+        .targetPort - port in the container 
+        .name - name of port
+        .protocol - protocol
+        .port - internal port
+    ]
+    .selector - selector of deployment by label 
+```
