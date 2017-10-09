@@ -2,8 +2,8 @@ The `chkit get` command prints the list of all user objects of one of 3 types:
 
 + *Deployment*
 + *Pod*
-+ *Service*
-and *Namespace* information.
++ *Service*  
++ and *Namespace* information.
 
 To get information about an object with `chkit get`, it is necessary to specify its name.
 
@@ -15,11 +15,7 @@ To execute `chkit get`, you need to specify:
 |------|----------|---------------------------------------|
 |      | KIND     | object type:  *Deployment*,  *Pod*, *Service* |
 
-or
 
-| Flag          | Parameter | Description                                        |
-|---------------|----------|-------------------------------------------------|
-| `--file` or `-f` | FILE     | JSON file, generated upon object creation |
 
 **Optional parameters:**
 
@@ -33,7 +29,7 @@ or
 | `--sort-by ` or `-s`        |           | sort list _Note_: by default, the list is sorted by "NAME"                            |
 
 ```
-$ chkit [--debug -d ] get (KIND [NAME] | --file —f FILE) [-o OUTPUT] [--namespace NAMESPACE][--help | -h]
+$ chkit [--debug -d ] get (KIND [NAME]) [-o OUTPUT] [--namespace NAMESPACE][--help | -h]
 ```
 **Example**
 ```
