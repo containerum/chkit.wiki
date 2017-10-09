@@ -33,10 +33,9 @@ or
 
 ```
 $ chkit [--debug -d ] run NAME
---configure |
---image -i IMAGE
+--configure | --image -i IMAGE
 [--env -e «KEY=VALUE»]
-[--volume -v «volumeLabel1=mountPath1»]\ 
+[--volume -v «volumeLabel1=mountPath1»] 
 [--port -p PORT]
 [--replicas -r REPLICAS_COUNT]
 [--memory -m MEMORY]
