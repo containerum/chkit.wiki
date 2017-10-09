@@ -14,4 +14,4 @@ In this section you will find the list of Containerum CLI commands and examples 
 | `run`     | running a Deployment                                                              |
 | `set`     | configuring Deployment settings                                                   |
 | `version` | client version info                                                               |
-| `volume`  | listing all external volumes or info about an particular volume                   |
+| `volume`  | listing all external volumes or info about a particular external volume           |
