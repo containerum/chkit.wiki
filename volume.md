@@ -14,7 +14,7 @@ There is no necessary parameters.
 
 
 ```
-$ chkit [--debug -d ] get (KIND [NAME] | --file —f FILE) [-o OUTPUT] [--namespace NAMESPACE][--help | -h]
+$ chkit volume [NAME] [flags]
 ```
 ### Пример
 ```
