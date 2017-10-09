@@ -47,7 +47,7 @@ $ chkit [--debug -d ] run NAME
 [--help | -h]
 ```
 
-An alternative way to execute `chkit run`, using `--configure flag`:
+An alternative way to execute `chkit run`, using `--configure` flag:
 
 ```
 $ chkit run NAME --configure
