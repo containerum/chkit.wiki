@@ -10,7 +10,7 @@ To execute chkit expose, you need to specify:
 |----------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |                | KIND     | type of object: *Deployment*                                                                                                                                                                                                                                                                                                                                                 |
 |                | NAME     | object name. _Note_: object name can only contain lower-case letters.                                                                                                                                                                                                                                                                                                   |
-| `--ports` or `-p` | PORTS    | Input format: To create an external service   PORTNAME:TARGETPORT[:PROTOCOL]  <br/>To create an internal service   PORTNAME:TARGETPORT:PORT[:PROTOCOL]    <br/>PORTNAME – port name inside the service   <br/>TARGETPORT – port number inside the *Pod*  <br/>PORT – internal port number   <br/>PROTOCOL - TCP or UDP protocol. <br/>Note: The default value for PROTOCOL = TCP |
+| `--ports` or `-p` | PORTS    | Input format:  <br/> <br/>To create an external service   PORTNAME:TARGETPORT[:PROTOCOL]  <br/> <br/>To create an internal service   PORTNAME:TARGETPORT:PORT[:PROTOCOL]     <br/><br/>PORTNAME – port name inside the service   <br/>TARGETPORT – port number inside the *Pod*  <br/>PORT – internal port number   <br/>PROTOCOL - TCP. <br/>Note: The default value for PROTOCOL = TCP |
 
 **Optional parameters:**
 
@@ -25,8 +25,15 @@ To execute chkit expose, you need to specify:
 $ chkit [--debug -d ] expose KIND NAME (-p --ports PORTS)[--namespace -n NAMESPACE][--help | -h]
 ```
 **Example**
+To create external service with TCP
 ```
 $ chkit expose deploy myapp -p portname:2321:TCP
+
+expose... OK
+```
+To create internal service with TCP
+```
+$ chkit expose deploy myapp -p portname:2321:2133:TCP
 
 expose... OK
 ```
