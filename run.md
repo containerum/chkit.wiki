@@ -22,8 +22,7 @@ or
 | `--env` or `-e`        | ENV            | environment variables for a container in the *Pod*                        |
 | `--volume` or `-v`         |                |add *Volume*|
 | `--ports` or `-p`      | PORTS          | ports to be opened                                     |
-| `--replicas` or `-r`   | REPLICAS_COUNT | number of replicas for *Pod*
-_Note_: the default value for REPLICAS_COUNT = 1                                       |
+| `--replicas` or `-r`   | REPLICAS_COUNT | number of replicas for *Pod* <br/>_Note_: the default value for REPLICAS_COUNT = 1                                       |
 | `--memory or -m`     | MEMORY         | amount of RAM per *Pod*   _Note_: the default value for MEMORY = 128Mi |
 | `--cpu` or `-c`        | CPU            | allocated part of CPU resources available to *Pod*. Note: the default value for CPU = 100m *Pod* |
 | `--commands` or `-cmd` | COMMANDS       | commands to be executed upon launching a container in *Pod*    |
