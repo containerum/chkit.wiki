@@ -24,8 +24,9 @@ To execute `chkit set`, you need to specify:
 $  chkit set KIND DEPLOY [CONTAINER] PARAMETER=VALUE [flags]
 ```
 ### Example
-```
+
 Set nginx image for an already running myapp application: 
+```
 $ chkit set deploy myapp image=nginx 
  
 http://146.185.135.181:3333/namespaces/default/container/myapp 
