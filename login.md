@@ -15,7 +15,7 @@ _Note_: for Ubuntu and MacOs the command is executed without necessary argument
 
 **For Windows:**
 
-Use this command with two necessary parameters:
+Use `chkit login` with two necessary parameters:
 
 | Flag               | Parameter  | Description                                                         |
 |--------------------|-----------|------------------------------------------------------------------|
@@ -23,11 +23,19 @@ Use this command with two necessary parameters:
 | `-p`         |           | password               |
 
 ### Example
+**For Ubuntu and MacOs:**
 ```
 $ chkit login 
 Enter your email: test@gmail.com 
 Password: 
 ********
+Successful login
+Token changed to:  QA0u64rOkTtCxxxxxxxxxxliUAnBnPlCbGQfpCQpzqM=
+```
+
+**For Windows:**
+```
+$ chkit login -l test@gmail.com -p ********
 Successful login
 Token changed to:  QA0u64rOkTtCxxxxxxxxxxliUAnBnPlCbGQfpCQpzqM=
 ```
