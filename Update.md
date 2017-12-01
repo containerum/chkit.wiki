@@ -1,4 +1,4 @@
-To update `chkit` you need to download binary for your OS here. Extract the file to directory, where there was previous version of `chkit`.
+To update `chkit` you need to download binary for your OS [here](https://github.com/containerum/chkit/releases). Extract the file to directory, where there was previous version of `chkit`.
 
 For **Ubuntu** and **MacOs**:
 ```
