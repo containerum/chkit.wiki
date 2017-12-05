@@ -64,8 +64,9 @@ RAM resources are measured in bytes. You can use both integral and fractional va
 *E.g.*, RAM = 1,00e+8byte = 100Mi = 100MB = 0,100Gi = 0,100GB.
 
 For example you have 1 CPU and 1GB RAM. If your launched deploy requires 0.3 CPU and 100MB RAM, then your Namespace's resources will look like this:
- 
-![](images/ram.png) ![](images/cpu.png)
+
+<img src="images/cpu.png" alt="Drawing" style="width: 200px;"/>
+<img src="images/ram.png" alt="Drawing" style="width: 200px;"/>
 
 ### Example
 ```
