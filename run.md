@@ -57,12 +57,16 @@ Then it is necessary to enter the only mandatory parameter – application image
 ### CPU and RAM units
 
 CPU units are measured in cpus units. You can use both integral and fractional values. Use the suffix m (milli).
-*E.g.*, CPU = 100m = 100mcpu = 0.1cpu.
+*E.g.*, CPU = 300m = 300mcpu = 0.3cpu.
 
 
 RAM resources are measured in bytes. You can use both integral and fractional values. Use the suffixes Mi(Mega) and Gi(Giga).
-*E.g.*, RAM = 1,28e+8byte = 128Mi = 128Mb = 0,128Gi = 0,128Gb.
+*E.g.*, RAM = 1,00e+8byte = 100Mi = 100MB = 0,100Gi = 0,100GB.
 
+For example you have 1 CPU and 1GB RAM. If your launched deploy requires 0.3 CPU and 100MB RAM, then your Namespace's resources will look like this:
+ 
+![](images/ram.png)
+![](images/cpu.png)
 
 ### Example
 ```
