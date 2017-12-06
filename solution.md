@@ -34,5 +34,5 @@ $ chkit [--debug -d ] solution list|run IMAGE
 ### Example
 Let's launch our Solution for front-end developers:
 ```
-$ chkit containerum/webpack-3.8-ssh-solution -e USER=react -e USER_PASS=12345678 -e NAME=sol -e CPU=500m -e RAM=500Mi
+$ chkit solution run containerum/webpack-3.8-ssh-solution -e USER=react -e USER_PASS=12345678 -e NAME=sol -e CPU=500m -e RAM=500Mi
 ```
