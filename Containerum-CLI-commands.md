@@ -13,5 +13,6 @@ In this section you will find the list of Containerum CLI commands and examples 
 | `restart` | restarting Pods                                                                   |
 | `run`     | running a Deployment                                                              |
 | `set`     | configuring Deployment settings                                                   |
+|`solution` | launch Solution                                                                   |
 | `version` | client version info                                                               |
 | `volume`  | listing all external volumes or info about a particular external volume           |
