@@ -17,7 +17,7 @@
   + [restart](https://github.com/containerum/chkit/wiki/restart)
   + [run](https://github.com/containerum/chkit/wiki/run)
   + [set](https://github.com/containerum/chkit/wiki/set)
+  + [solution](https://github.com/containerum/chkit/wiki/solution)
   + [version](https://github.com/containerum/chkit/wiki/version)
   + [volume](https://github.com/containerum/chkit/wiki/volume)
 + ### [Update](https://github.com/containerum/chkit/wiki/Update)
-
