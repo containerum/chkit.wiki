@@ -1,15 +1,16 @@
-The `chkit solution` command позволяет запускать solutions на плфтформе Containerum.
-При создании Solution автоматически создается deploy и service к нему.
+The `chkit solution` command launch solutions on Containerum platform.
+
+Command automatically creates a Deployment and Service.
 
 ### Command syntax
 To execute `chkit solution` command, you need to specify одну из команд:
 
 | Command | Description                                                               |
 |----------|------------------------------------------------------------------------|
-| list     | Вывод списка Solution |
-| run    | Запуск Solution    |                                                 |
+| list     | print list of Solutions |
+| run    | launch Solution    |                                                 |
 
-и параметры:
+and parameter:
 
 | Flag                | Parameter       | Description                                                         |
 |---------------------|----------------|------------------------------------------------------------------|
@@ -31,7 +32,7 @@ $ chkit [--debug -d ] solution list|run IMAGE
 ```
 
 ### Example
-Запустим Solution для front-end разработчика:
+Let's launch Solution for a front-end developer:
 ```
 $ chkit containerum/webpack-3.8-ssh-solution -e USER=react -e USER_PASS=12345678 -e NAME=sol -e CPU=500m -e RAM=500Mi
 ```
