@@ -1,6 +1,6 @@
 1. Before you begin using the platform, you have to create an account by registering with [containerum.com](https://containerum.com).
 
-2. Next download and install Containerum CLI with binaries for MacOs, Ubuntu x32, Ubuntu x64, Windows x32 and Windows x64 by clicking on the [link](https://github.com/containerum/chkit/releases).
+2. Next download and install Containerum CLI with binaries for [MacOs](https://web.api.containerum.io:5000/download/chkit?os=mac_x64), [Ubuntu x32](https://web.api.containerum.io:5000/download/chkit?os=linux_x86), [Ubuntu x64](https://web.api.containerum.io:5000/download/chkit?os=linux_x64), [Windows x32](https://web.api.containerum.io:5000/download/chkit?os=windows_x86) and [Windows x64](https://web.api.containerum.io:5000/download/chkit?os=windows_x64).
 
 You can work with Containerum CLI through Terminal.
 
