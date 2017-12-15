@@ -1,4 +1,4 @@
-You can download binaries for MacOs, Ubuntu x32, Ubuntu x64, Windows x32 and Windows x64 [here](https://github.com/containerum/chkit/releases).
+You can download binaries for [MacOs](https://web.api.containerum.io:5000/download/chkit?os=mac_x64), [Ubuntu x32](https://web.api.containerum.io:5000/download/chkit?os=linux_x86), [Ubuntu x64](https://web.api.containerum.io:5000/download/chkit?os=linux_x64), [Windows x32](https://web.api.containerum.io:5000/download/chkit?os=windows_x86) and [Windows x64](https://web.api.containerum.io:5000/download/chkit?os=windows_x64).
 Extract the file to any directory. 
 
 for **Ubuntu** and **MacOs**:
@@ -41,7 +41,6 @@ Now you can run the client with a simple command from any directory:
 ```
 $ chkit
 ```
-
 
 
 
