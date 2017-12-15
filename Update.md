@@ -1,4 +1,4 @@
-To update `chkit` you need to download binary for your OS [here](https://github.com/containerum/chkit/releases). Extract the file to the same directory as the previous version of `chkit`.
+To update `chkit` you need to download binary for [MacOs](https://web.api.containerum.io:5000/download/chkit?os=mac_x64), [Ubuntu x32](https://web.api.containerum.io:5000/download/chkit?os=linux_x86), [Ubuntu x64](https://web.api.containerum.io:5000/download/chkit?os=linux_x64), [Windows x32](https://web.api.containerum.io:5000/download/chkit?os=windows_x86) and [Windows x64](https://web.api.containerum.io:5000/download/chkit?os=windows_x64). Extract the file to the same directory as the previous version of `chkit`.
 
 For **Ubuntu** and **MacOs**:
 ```
