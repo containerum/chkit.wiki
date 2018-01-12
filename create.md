@@ -31,8 +31,9 @@ $ chkit create -f MyDeploy.json
 
 create... OK
 ```
-To create for example nginx *Deployment* you can use this template:
+To create for example `nginx` *Deployment* you can use this template:
 
+_**Note**:_ in this template "default-volume" is the name of Volume. To get list of all your Volumes use `chkit volume` command and use this template with the name of one of your own Volume.
 ```
 {
     "kind": "Deployment",
@@ -102,6 +103,8 @@ To create for example nginx *Deployment* you can use this template:
     }
 }	
 ```
+
+
 To create *Service* for nginx you can use this template:
 
 ```
