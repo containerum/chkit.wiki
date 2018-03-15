@@ -1,4 +1,4 @@
-  ## [Home](https://github.com/containerum/chkit/wiki)
+  ## [Containerum CLI Documentation](https://github.com/containerum/chkit/wiki)
 + ### [Start Guide](https://github.com/containerum/chkit/wiki/Start-Guide)
 + ### [Installation](https://github.com/containerum/chkit/wiki/Installing-Containerum-CLI-from-binaries)
   + [Authentification](https://github.com/containerum/chkit/wiki/Authentification)
