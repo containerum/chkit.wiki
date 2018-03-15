@@ -24,4 +24,4 @@ If you have several _Namespaces_, you can clearly indicate the one you need by s
 
 where NAMESPACE is _Namespace_ name.
 
-8. Now you can launch your first application with our small [guide] (https://containerum.com/how-to/launchimageoncontainerum/)
+8. Now you can launch your first application with our small [guide](https://containerum.com/how-to/launchimageoncontainerum/)
