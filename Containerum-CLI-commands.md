@@ -1,19 +1,19 @@
 
 ## chkit
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Chkit is a terminal client for containerum.io powerful API
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
   -n, --namespace string   
   -p, --password string    account password
   -q, --quiet              quiet mode
   -u, --username string    account username
 
-###Subcommands :
+### Subcommands :
   + create : Create deployment or service
   + delete : Delete resource
   + doc : Print full chkit help
@@ -29,86 +29,86 @@
   + version : Print version
   
 
-##version
+## version
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Print version
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   
 
-##update
+## update
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  update chkit client
-###Example:
+### Example:
   chkit update [from github|dir <path>] [--debug]
-###Flags  :
+### Flags  :
       --debug   print debug information
 
-###Subcommands :
+### Subcommands :
   + from : 
   
 
-##update from
+## update from
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   + dir : update from local directory
   + github : update from github releases
   
 
-##from github
+## from github
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  update from github releases
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   
 
-##from dir
+## from dir
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  update from local directory
-###Example:
+### Example:
   chkit update from dir <path> [--debug]
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   
 
-##set
+## set
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Set configuration variables
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   + access : set namespace access
   + containerum-api : 
   + default-namespace : set default namespace
@@ -116,140 +116,140 @@
   + replicas : set deployment replicas
   
 
-##set replicas
+## set replicas
 
-###Aliases:
+### Aliases:
   re, rep, repl, replica
-###Usage  :
+### Usage  :
  Sets deployment replicas
-###Example:
+### Example:
   chkit set replicas [-n namespace_label] [-d depl_label] [N_replicas]
-###Flags  :
+### Flags  :
   -d, --deployment string   deployment name
   -r, --replicas uint       replicas, 1..15 (default 1)
 
-###Subcommands :
+### Subcommands :
   
 
-##set image
+## set image
 
-###Aliases:
+### Aliases:
   imgs, img, im, images
-###Usage  :
+### Usage  :
  Sets container image in specific deployment.
 If deployment contains only one container, then uses that container by default.
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
   -c, --container string    container label
   -d, --deployment string   deployment label
   -f, --force               suppress confirmation
   -i, --image string        new image
 
-###Subcommands :
+### Subcommands :
   
 
-##set default-namespace
+## set default-namespace
 
-###Aliases:
+### Aliases:
   def-ns, default-ns, defns, def-namespace
-###Usage  :
+### Usage  :
  set default namespace
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   
 
-##set containerum-api
+## set containerum-api
 
-###Aliases:
+### Aliases:
   api, current-api, api-addr, API
-###Usage  :
+### Usage  :
  
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
       --allow-self-signed-certs   
 
-###Subcommands :
+### Subcommands :
   
 
-##set access
+## set access
 
-###Aliases:
+### Aliases:
   namespace-access, ns-access
-###Usage  :
+### Usage  :
  set namespace access
-###Example:
+### Example:
   chkit set access $USERNAME $ACCESS_LEVEL [--namespace $ID]
-###Flags  :
+### Flags  :
   -f, --force   suppress confirmation
 
-###Subcommands :
+### Subcommands :
   
 
-##run
+## run
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Run a solution
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
   -h, --help   Print help for chkit
 
-###Subcommands :
+### Subcommands :
   + solution : run solution from public template
   
 
-##run solution
+## run solution
 
-###Aliases:
+### Aliases:
   sol, solutions, sols, solu, so
-###Usage  :
+### Usage  :
  run solution from public template
-###Example:
+### Example:
   chkit run solution [$PUBLIC_SOLUTION] [--env=KEY1:VALUE1,KEY2:VALUE2] [--file $FILENAME] [--force]
-###Flags  :
+### Flags  :
       --branch string   solution git repo branch, optional (default "master")
       --env string      solution environment variables, optional
       --file string     file with solution data, .yaml or .json, stdin if '-', optional
   -f, --force           create solution without confirmation, optional
       --name string     solution name, optional, autogenerated if void
 
-###Subcommands :
+### Subcommands :
   
 
-##replace
+## replace
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Replace deployment or service
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   + configmap : 
   + deployment : replace deployment
   + ingress : patch ingress with new attributes
   + service : replace service
   
 
-##replace service
+## replace service
 
-###Aliases:
+### Aliases:
   srv, services, svc, serv
-###Usage  :
+### Usage  :
  Replaces service.
 Has an one-line mode, suitable for integration with other tools, and an interactive wizard mode
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
       --deployment string   deployment name, optional
       --domain string       service domain, optional
       --file string         create service from file
@@ -259,37 +259,37 @@ Has an one-line mode, suitable for integration with other tools, and an interact
       --protocol string     service port protocol, optional (default "TCP")
       --target-port int     service target port, optional (default 80)
 
-###Subcommands :
+### Subcommands :
   
 
-##replace ingress
+## replace ingress
 
-###Aliases:
+### Aliases:
   ingr, ingresses, ing
-###Usage  :
+### Usage  :
  Replaces ingress with new, use --force flag to write one-liner command, omitted attributes are inherited from previous ingress.
-###Example:
+### Example:
   chkit replace ingress $INGRESS [--force] [--service $SERVICE] [--port 80] [--tls-secret letsencrypt]
-###Flags  :
+### Flags  :
   -f, --force               replace ingress without confirmation
       --host string         ingress host, optional
       --port int            ingress endpoint port, optional (default 8080)
       --service string      ingress endpoin service, optional
       --tls-secret string   ingress tls-secret, use 'letsencrypt' for automatic HTTPS, '-' to use HTTP, optional
 
-###Subcommands :
+### Subcommands :
   
 
-##replace deployment
+## replace deployment
 
-###Aliases:
+### Aliases:
   depl, deployments, deploy
-###Usage  :
+### Usage  :
  Replaces deployment.
 Has an one-line mode, suitable for integration with other tools, and an interactive wizard mode
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
       --container-name string   container name, equal to image name by default
       --cpu uint                container CPU limit in mCPU, optional (default 200)
       --env stringArray         container env variable in KEY0:VALUE0 KEY1:VALUE1 format
@@ -299,107 +299,107 @@ Has an one-line mode, suitable for integration with other tools, and an interact
       --memory uint             container memory limit im Mb, optional (default 256)
       --replicas int            replicas, optional (default 1)
 
-###Subcommands :
+### Subcommands :
   
 
-##replace configmap
+## replace configmap
 
-###Aliases:
+### Aliases:
   cm, confmap, conf-map, comap
-###Usage  :
+### Usage  :
  
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
       --file string         file with configmap data, .json, .yaml, .yml
       --file-item strings   configmap file item: $KEY:$FILENAME (default [])
       --force               suppress confirmation
       --item strings        configmap item: $KEY:$VALUE (default [])
 
-###Subcommands :
+### Subcommands :
   
 
-##rename
+## rename
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Rename resource
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   + namespace : 
   
 
-##rename namespace
+## rename namespace
 
-###Aliases:
+### Aliases:
   ns, namespaces
-###Usage  :
+### Usage  :
  
-###Example:
+### Example:
   chkit rename ns $ID $NEW_NAME
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   
 
-##logs
+## logs
 
-###Aliases:
+### Aliases:
   log
-###Usage  :
+### Usage  :
  view pod logs. Aliases: log
-###Example:
+### Example:
   logs pod_label [container] [--follow] [--prev] [--tail n] [--quiet]
-###Flags  :
+### Flags  :
   -f, --follow      follow pod logs
   -t, --tail uint   print last <value> log lines (default 100)
 
-###Subcommands :
+### Subcommands :
   
 
-##login
+## login
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Login to system
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
       --default-namespace string   use as default namespace, if '-', then use first one
 
-###Subcommands :
+### Subcommands :
   
 
-##help [command]
+## help [command]
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Help provides help for any command in the application.
 Simply type chkit help [path to command] for full details.
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   
 
-##get
+## get
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Get resource data
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   + access : get namespace access
   + configmap : 
   + containerum-api : 
@@ -413,189 +413,189 @@ Simply type chkit help [path to command] for full details.
   + solution : get solutions
   
 
-##get solution
+## get solution
 
-###Aliases:
+### Aliases:
   sol, solutions, sols, solu, so
-###Usage  :
+### Usage  :
  Show solution list, available for run. To search solution by name add arg
-###Example:
+### Example:
   chkit get solution [name]
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   
 
-##get service
+## get service
 
-###Aliases:
+### Aliases:
   srv, services, svc, serv
-###Usage  :
+### Usage  :
  chkit get service service_label [-o yaml/json] [-f output_file]
-###Example:
+### Example:
   Shows service info
-###Flags  :
+### Flags  :
   -f, --file string     output file (default "-")
   -o, --output string   output format [yaml/json]
 
-###Subcommands :
+### Subcommands :
   
 
-##get profile
+## get profile
 
-###Aliases:
+### Aliases:
   me, user
-###Usage  :
+### Usage  :
  Shows profile info
-###Example:
+### Example:
   chkit get profile
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   
 
-##get pod
+## get pod
 
-###Aliases:
+### Aliases:
   po, pods
-###Usage  :
+### Usage  :
  shows pod info. Aliases: po, pods
-###Example:
+### Example:
   chkit get pod pod_label [-o yaml/json] [-f output_file]
-###Flags  :
+### Flags  :
   -f, --file string     output file (default "-")
   -o, --output string   output format (json/yaml)
 
-###Subcommands :
+### Subcommands :
   
 
-##get namespace
+## get namespace
 
-###Aliases:
+### Aliases:
   ns, namespaces
-###Usage  :
+### Usage  :
  shows namespace data or namespace list. Aliases: ns, namespaces
-###Example:
+### Example:
   chkit get $ID... [-o yaml/json] [-f output_file]
-###Flags  :
+### Flags  :
   -f, --file string     output file
   -o, --output string   output format (json/yaml)
 
-###Subcommands :
+### Subcommands :
   
 
-##get ingress
+## get ingress
 
-###Aliases:
+### Aliases:
   ingr, ingresses, ing
-###Usage  :
+### Usage  :
  Shows ingress data
-###Example:
+### Example:
   chkit get ingress ingress_names... [-n namespace_label] [-o yaml/json]
-###Flags  :
+### Flags  :
   -f, --file string     output file
   -o, --output string   output format (yaml/json)
 
-###Subcommands :
+### Subcommands :
   
 
-##get deployment
+## get deployment
 
-###Aliases:
+### Aliases:
   depl, deployments, deploy
-###Usage  :
+### Usage  :
  Shows deployment data
-###Example:
+### Example:
   namespace deployment_names... [-n namespace_label]
-###Flags  :
+### Flags  :
   -f, --file string     output file
   -o, --output string   output format (yaml/json)
 
-###Subcommands :
+### Subcommands :
   
 
-##get default-namespace
+## get default-namespace
 
-###Aliases:
+### Aliases:
   default-ns, def-ns
-###Usage  :
+### Usage  :
  print default
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   
 
-##get containerum-api
+## get containerum-api
 
-###Aliases:
+### Aliases:
   api, current-api, api-addr, API
-###Usage  :
+### Usage  :
  
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   
 
-##get configmap
+## get configmap
 
-###Aliases:
+### Aliases:
   cm, confmap, conf-map, comap
-###Usage  :
+### Usage  :
  
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
       --file string     output file (default "-")
   -o, --output string   output format yaml/json
 
-###Subcommands :
+### Subcommands :
   
 
-##get access
+## get access
 
-###Aliases:
+### Aliases:
   namespace-access, ns-access
-###Usage  :
+### Usage  :
  get namespace access
-###Example:
+### Example:
   chkit get ns-access $ID
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   
 
-##doc
+## doc
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Print full chkit help
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
       --command string   print docs for command and its subcommands, example 'chkit doc --command "create depl"'
   -h, --help             help for doc
       --md               generate markdown docs
       --output string    output file, STDOUT by default
 
-###Subcommands :
+### Subcommands :
   
 
-##delete
+## delete
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Delete resource
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   + configmap : delete configmap
   + deployment : delete deployment in specific namespace
   + ingress : delete ingress
@@ -604,138 +604,138 @@ Simply type chkit help [path to command] for full details.
   + service : delete service in specific namespace
   
 
-##delete service
+## delete service
 
-###Aliases:
+### Aliases:
   srv, services, svc, serv
-###Usage  :
+### Usage  :
  Deletes service in namespace
-###Example:
+### Example:
   chkit delete service service_label [-n namespace]
-###Flags  :
+### Flags  :
   -f, --force   force delete without confirmation
 
-###Subcommands :
+### Subcommands :
   
 
-##delete pod
+## delete pod
 
-###Aliases:
+### Aliases:
   po, pods
-###Usage  :
+### Usage  :
  deletes pods. Aliases: po, pods
-###Example:
+### Example:
   chkit delete pod pod_name [-n namespace]
-###Flags  :
+### Flags  :
   -f, --force   delete pod without confirmation
 
-###Subcommands :
+### Subcommands :
   
 
-##delete namespace
+## delete namespace
 
-###Aliases:
+### Aliases:
   ns, namespaces
-###Usage  :
+### Usage  :
  delete namespace deletes namespace with name, provided by first arg. Aliases: ns, namespaces
-###Example:
+### Example:
   chkit delete namespace $ID
-###Flags  :
+### Flags  :
   -f, --force   force delete without confirmation
 
-###Subcommands :
+### Subcommands :
   
 
-##delete ingress
+## delete ingress
 
-###Aliases:
+### Aliases:
   ingr, ingresses, ing
-###Usage  :
+### Usage  :
  Deletes ingress
-###Example:
+### Example:
   chkit delete ingress $INGRESS [-n $NAMESPACE] [--force]
-###Flags  :
+### Flags  :
   -f, --force   delete ingress without confirmation
 
-###Subcommands :
+### Subcommands :
   
 
-##delete deployment
+## delete deployment
 
-###Aliases:
+### Aliases:
   depl, deployments, deploy
-###Usage  :
+### Usage  :
  Deletes deployment in specific namespace.
 Use --force flag to suppress confirmation
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
   -f, --force   delete without confirmation
 
-###Subcommands :
+### Subcommands :
   
 
-##delete configmap
+## delete configmap
 
-###Aliases:
+### Aliases:
   cm, confmap, conf-map, comap
-###Usage  :
+### Usage  :
  delete configmap
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
   -f, --force   suppress confirmation
 
-###Subcommands :
+### Subcommands :
   
 
-##create
+## create
 
-###Aliases:
+### Aliases:
   
-###Usage  :
+### Usage  :
  Create deployment or service
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
 
-###Subcommands :
+### Subcommands :
   + configmap : 
   + deployment : create deployment
   + ingress : create ingress
   + service : create service
   
 
-##create service
+## create service
 
-###Aliases:
+### Aliases:
   srv, services, svc, serv
-###Usage  :
+### Usage  :
  create service for provided pod in provided namespace
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
       --deploy string      service deployment, required
   -f, --file string        file with service data (default "-")
       --force              create service without confirmation
-      --name string        service name, optional (default "sage-geiger")
+      --name string        service name, optional (default "reef-morin")
       --port int           service port, optional
-      --port-name string   service port name, optional (default "amundsenia-manatee")
+      --port-name string   service port name, optional (default "rammstein-cinnamon")
       --proto string       service protocol, optional (default "TCP")
       --target-port int    service target port, optional (default 80)
 
-###Subcommands :
+### Subcommands :
   
 
-##create ingress
+## create ingress
 
-###Aliases:
+### Aliases:
   ingr, ingresses, ing
-###Usage  :
+### Usage  :
  Creates ingress. TLS with LetsEncrypt and custom cert is available
-###Example:
+### Example:
   chkit create ingress [--force] [--filename ingress.json] [-n prettyNamespace]
-###Flags  :
+### Flags  :
   -f, --force               create ingress without confirmation
       --host string         ingress host (example: prettyblog.io), required
       --path string         path to endpoint (example: /content/pages), optional
@@ -744,20 +744,20 @@ Use --force flag to suppress confirmation
       --tls-cert string     TLS cert file, optional
       --tls-secret string   TLS secret string, optional
 
-###Subcommands :
+### Subcommands :
   
 
-##create deployment
+## create deployment
 
-###Aliases:
+### Aliases:
   depl, deployments, deploy
-###Usage  :
+### Usage  :
  Creates new deployment.
 Has an one-line mode, suitable for integration with other tools,
 and an interactive wizard mod
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
       --configmap strings   container configmap, CONTAINER_NAME@CONFIGMAP_NAME@MOUNTPATH in case of multiple containers or
                             CONFIGMAP_NAME@MOUNTPATH or CONFIGMAP_NAME in case of one container.
                             If MOUNTPATH is omitted, then use /etc/CONFIGMAP_NAME as mountpath (default [])
@@ -778,24 +778,24 @@ and an interactive wizard mod
                             VOLUME_NAME@MOUNTPATH or VOLUME_NAME in case of one container.
                             If MOUNTPATH is omitted, then use /mnt/VOLUME_NAME as mountpath (default [])
 
-###Subcommands :
+### Subcommands :
   
 
-##create configmap
+## create configmap
 
-###Aliases:
+### Aliases:
   cm, confmap, conf-map, comap
-###Usage  :
+### Usage  :
  
-###Example:
+### Example:
   
-###Flags  :
+### Flags  :
       --file string           file with configmap data
   -f, --force                 suppress confirmation
       --item-file strings     configmap file, KEY:FILE_PATH or FILE_PATH
       --item-string strings   configmap item, KEY:VALUE string pair
-      --name string           configmap name (default "phocaea-jacobi")
+      --name string           configmap name (default "erigone-galvanono")
 
-###Subcommands :
+### Subcommands :
   
 
